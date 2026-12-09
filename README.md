@@ -68,6 +68,12 @@ Hold the line until the circle grows, then drag · R² closer to 1 = straighter 
 
 ## 📦 Version History
 
+### v1.14.1
+
+**Fiber Color Code**
+- Added a Comments view to the Lookup tab, displaying only fibers with comments in a flat list.
+- Added Export to PDF for the fiber comments list.
+
 ### v1.14.0
 
 **Fiber Color Code**
