@@ -40,7 +40,7 @@ EC FusionKit
 
 ## 🖼 UI Preview
 
-![Screen 1](images/Screenshot_32.jpg)
+![Screen 1](images/Screenshot_36.jpg)
 
 ![Screen 2](images/Screenshot_30.jpg)
 
