@@ -49,7 +49,7 @@ Hold the line until the circle grows, then drag · R² closer to 1 = straighter 
 
 ![Screen 3](images/Screenshot_12.jpg)
 
-![Screen 4](images/Screenshot_33.jpg)
+![Screen 4](images/Screenshot_35.jpg)
 
 ![Screen 12](images/Screenshot_34.jpg)
 
