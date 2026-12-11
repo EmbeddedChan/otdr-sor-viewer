@@ -49,9 +49,8 @@ Hold the line until the circle grows, then drag · R² closer to 1 = straighter 
 
 ![Screen 3](images/Screenshot_12.jpg)
 
-# Fiber Color Code UI:
-
-![Screen 4](images/Screenshot_40.jpg)
+Fiber Color Code UI:
+![Screen 14](images/Screenshot_40.jpg)
 
 ![Screen 4](images/Screenshot_37.jpg)
 
