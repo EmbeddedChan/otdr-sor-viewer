@@ -58,6 +58,7 @@ Hold the line until the circle grows, then drag · R² closer to 1 = straighter 
 
 ![Screen 12](images/Screenshot_34.jpg)
 
+### Optical Link Budget UI:
 ![Screen 5](images/Screenshot_17.jpg)
 
 ![Screen 6](images/Screenshot_19.jpg)
